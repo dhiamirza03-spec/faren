@@ -1,0 +1,45 @@
+@import "tailwindcss" source(none);
+@source "../";
+@source not "../../.next";
+@source not "../../.next-build";
+@source not "../../node_modules";
+
+:root {
+  --color-shell: #f5efe6;
+  --color-surface: #ffffff;
+  --color-ink: #163242;
+  --color-ink-strong: #0c2230;
+  --color-muted: #5f7180;
+  --color-border: #d9d7d1;
+  --color-accent: #e29156;
+  --color-accent-soft: rgba(226, 145, 86, 0.16);
+}
+
+@theme inline {
+  --color-background: var(--color-shell);
+  --color-foreground: var(--color-ink);
+  --font-sans: "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-mono: "Consolas", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top, rgba(226, 145, 86, 0.08), transparent 30%),
+    linear-gradient(180deg, #fbf7f1 0%, #f5efe6 100%);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
